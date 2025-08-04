@@ -1,0 +1,3 @@
+1. Connect to binance websockets
+2. Display the first 20 coins despite them being positive or negative and sort them by net profits
+3. Display format should be STEP A (PRICE A→B), STEP B (PRICE B→C), STEP C (PRICE C→A), RATE, NETPROFIT,   VOLUME

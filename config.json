@@ -1,0 +1,11 @@
+{
+  "capital": 100,
+  "profitThreshold": 0.5,
+  "botMode": true,
+  "telegram": {
+    "enabled": true,
+    "token": "8200924167:AAHYm_VZOzqcroifc2FZDkyZSXfAeszcFAE",
+    "chatId": "6145753133"
+  },
+  "blacklist": ["UP", "DOWN", "BULL", "BEAR", "VEN", "HC", "YOYO"]
+}
